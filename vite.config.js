@@ -3,5 +3,6 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  base: '/AdaptiveOptics3/',
+  // Relative asset URLs work reliably on the GitHub Pages project path.
+  base: './',
 });
